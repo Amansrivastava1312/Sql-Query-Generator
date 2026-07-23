@@ -1,0 +1,41 @@
+# ---- Secrets / Environment ----
+.env
+.env.*
+*.key
+
+# ---- Python cache ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ---- Virtual environment ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Vector store (generated, do NOT push) ----
+
+
+
+
+
+
+*.faiss
+.cache/
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Test / coverage ----
+.pytest_cache/
+.coverage
+htmlcov/
